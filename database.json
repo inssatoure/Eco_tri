@@ -1,0 +1,444 @@
+{
+  "leads": [
+    {
+      "id": "lead-1",
+      "name": "Bacar Ndiaye",
+      "email": "bacar@example.sn",
+      "phone": "+221 77 645 12 34",
+      "company": "Restaurant L'Espadon (Dakar Plateau)",
+      "type": "entreprise",
+      "source": "WhatsApp Incoming",
+      "status": "Contacté",
+      "lossReason": "",
+      "assignedTo": "Moussa Sarr",
+      "value": 120000,
+      "createdAt": "2026-06-18T10:00:00Z",
+      "notes": "Demande un devis pour collecte de biodéchets quotidienne + mise en place du tri."
+    },
+    {
+      "id": "lead-2",
+      "name": "Awa Diop",
+      "email": "awa.diop@orange.sn",
+      "phone": "+221 76 123 45 67",
+      "company": "",
+      "type": "menage",
+      "source": "Site Web Formulaire",
+      "status": "Contacté",
+      "lossReason": "",
+      "assignedTo": "Fatou Diallo",
+      "value": 15000,
+      "createdAt": "2026-06-19T08:30:00Z",
+      "notes": "Quartier Almadies. Intéressée par le Pack Premium (collecte 3x/semaine + bac roulant fourni)."
+    },
+    {
+      "id": "lead-3",
+      "name": "Directeur Technique",
+      "email": "tech@btpsenegal.com",
+      "phone": "+221 78 980 90 90",
+      "company": "Constructions du Rail (BTP)",
+      "type": "entreprise",
+      "source": "Appel Direct",
+      "status": "Diagnostic",
+      "lossReason": "",
+      "assignedTo": "Moussa Sarr",
+      "value": 450000,
+      "createdAt": "2026-06-15T14:15:00Z",
+      "notes": "Besoin de location de 2 bennes de chantier de 15m³ pour gravats à Diamniadio."
+    },
+    {
+      "id": "lead-4",
+      "name": "Mariama Sy",
+      "email": "mariama@gamy.sn",
+      "phone": "+221 70 876 54 32",
+      "company": "Supérette Gami Ngor",
+      "type": "entreprise",
+      "source": "WhatsApp Incoming",
+      "status": "Proposition",
+      "lossReason": "",
+      "assignedTo": "Fatou Diallo",
+      "value": 85000,
+      "createdAt": "2026-06-17T11:20:00Z",
+      "notes": "Proposition commerciale envoyée pour collecte de cartons et emballages 2x/semaine."
+    },
+    {
+      "id": "lead-5",
+      "name": "Jean-Pierre Mendy",
+      "email": "jp@mendy-btp.sn",
+      "phone": "+221 77 345 67 89",
+      "company": "Mendy Chantiers",
+      "type": "entreprise",
+      "source": "Site Web Formulaire",
+      "status": "Perdu",
+      "lossReason": "Prix trop élevé comparé aux collecteurs informels",
+      "assignedTo": "Moussa Sarr",
+      "value": 300000,
+      "createdAt": "2026-06-10T09:00:00Z",
+      "notes": "Chantier de rénovation à Yoff. A refusé le devis de 300 000 FCFA/mois."
+    },
+    {
+      "id": "lead-1781960665385",
+      "name": "Inssa Toure",
+      "email": "gch@gl.om",
+      "phone": "+2214454655",
+      "company": "Reclycage plastique",
+      "type": "menage",
+      "source": "Formulaire Web",
+      "status": "Nouveau lead",
+      "lossReason": "",
+      "assignedTo": "Moussa Sarr",
+      "value": 15000,
+      "createdAt": "2026-06-20T13:04:25.386Z",
+      "notes": "interssé mois prochain"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "Famille Silla",
+      "email": "silla.f@orange.sn",
+      "phone": "+221 77 555 44 33",
+      "address": "Villa 412, Rue Ng-12, Ngor, Dakar",
+      "gps": {
+        "lat": 14.7475,
+        "lng": -17.5147
+      },
+      "neighborhood": "Ngor",
+      "type": "menage",
+      "activePack": "Pack Standard (9 000 FCFA/mois)",
+      "status": "Actif",
+      "collectionCalendar": [
+        "Mardi",
+        "Vendredi"
+      ],
+      "joinedAt": "2025-01-10T12:00:00Z"
+    },
+    {
+      "id": "cust-2",
+      "name": "Clinique de l'Amitié",
+      "email": "contact@cliniqueamitie.sn",
+      "phone": "+221 33 824 12 12",
+      "address": "Avenue Blaise Diagne, Médina, Dakar",
+      "gps": {
+        "lat": 14.6854,
+        "lng": -17.4475
+      },
+      "neighborhood": "Médina",
+      "type": "entreprise",
+      "activePack": "Formule Pro Sanitaire (180 000 FCFA/mois)",
+      "status": "Actif",
+      "collectionCalendar": [
+        "Lundi",
+        "Mercredi",
+        "Vendredi",
+        "Dimanche"
+      ],
+      "joinedAt": "2024-06-15T09:00:00Z"
+    },
+    {
+      "id": "cust-3",
+      "name": "Boulangerie Jaama",
+      "email": "boulangeriejaama@gmail.com",
+      "phone": "+221 77 122 34 56",
+      "address": "Route de Rufisque, Thiaroye, Dakar",
+      "gps": {
+        "lat": 14.7645,
+        "lng": -17.3712
+      },
+      "neighborhood": "Rufisque",
+      "type": "entreprise",
+      "activePack": "Pack Pro Recyclage (75 000 FCFA/mois)",
+      "status": "Actif",
+      "collectionCalendar": [
+        "Lundi",
+        "Jeudi"
+      ],
+      "joinedAt": "2025-03-22T08:00:00Z"
+    },
+    {
+      "id": "cust-4",
+      "name": "Amadou Kane",
+      "email": "kane.amadou@outlook.sn",
+      "phone": "+221 76 999 88 11",
+      "address": "Cité Keur Gorgi, Sacré-Cœur, Dakar",
+      "gps": {
+        "lat": 14.7121,
+        "lng": -17.4691
+      },
+      "neighborhood": "Keur Gorgi",
+      "type": "menage",
+      "activePack": "Pack Premium (15 000 FCFA/mois)",
+      "status": "Actif",
+      "collectionCalendar": [
+        "Lundi",
+        "Mercredi",
+        "Samedi"
+      ],
+      "joinedAt": "2025-02-01T15:30:00Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "coll-1",
+      "customerId": "cust-1",
+      "customerName": "Famille Silla",
+      "neighborhood": "Ngor",
+      "routeId": "route-today-1",
+      "scheduledDate": "2026-06-20",
+      "status": "Complété",
+      "collectedWeightKg": 18.5,
+      "collectedAt": "2026-06-20T08:45:00Z",
+      "driverName": "Pathé Diagne",
+      "photoBefore": "",
+      "photoAfter": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "signature": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "coll-2",
+      "customerId": "cust-4",
+      "customerName": "Amadou Kane",
+      "neighborhood": "Keur Gorgi",
+      "routeId": "route-today-1",
+      "scheduledDate": "2026-06-20",
+      "status": "Complété",
+      "collectedWeightKg": 15.5,
+      "collectedAt": "2026-06-20T13:07:55.101Z",
+      "driverName": "Pathé Diagne",
+      "photoBefore": "",
+      "photoAfter": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "signature": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVQAAABQCAYAAABGdI0XAAADhklEQVR4AezUW6rbMBCA4dCF9LHQLXT/dAuFPp6VHEyecnNsRbY0M18hBxJfJH1T/h8X/wgQIECgi4CgdmH0EgIECFwugup/AQECBDoJ3AS10zu9hgABAiUFBLXk2B2aAIEjBAT1CFXvJECgpMDroJbkcGgCBAi0Cwhqu50nCRAgcCMgqDccvhAgQKBdYGNQ2xfwJAECBKoICGqVSTsnAQKHCwjq4cQWIECgikBLUKvYOCcBAgR2CQjqLi43EyBA4LWAoL62cYUAAQK7BD4O6q7V3EyAAIHEAoKaeLiORoDAuQKCeq631QgQSCzQN6iJoRyNAAEC7wQE9Z2Q6wQIENgoIKgbodxGgACBdwIHBvXd0q4TIEAgl4Cg5pqn0xAgMFBAUAfiW5oAgVwCZwU1l5rTECBA4ImAoD5B8RMBAgRaBAS1Rc0zBAgQeCIwJKhP9uGnQAI/f//5v3wCbdlWCZwiIKinMFuEAIEKAoJaYcqdz/j17++v5dP5tV5HILzA+KCGJ3QAAgQIXAUE9ergLwECBD4WENSPCb2AAAECV4HJgnrdlL8ECBCIKCCoEadmzwQITCkgqFOOxaYIEIgoMHNQI3raMwEChQUEtfDwHZ0Agb4CgtrX09sIECgsECaohWfk6AQIBBEQ1CCDsk0CBOYXENT5Z2SHBAgEEYgZ1CC4tkmAQC0BQa01b6clQOBAAUE9ENerCRCoJZAgqLUG5rQECMwrIKjzzsbOCBAIJiCowQZmuwQIzCuQLajzStsZAQLpBQQ1/YgdkACBswQE9Sxp6xAgkF4gdVDTT88BCRCYSkBQpxqHzRAgEFlAUCNPz94JEJhKoE5Qp2K3GQIEMgoIasapOhMBAkMEBHUIu0UJEMgoUDSoGUfpTAQIjBYQ1NETsD4BAmkEBDXNKB2EAIHRAoJ6uYyegfUJEEgiIKhJBukYBAiMFxDU8TOwAwIEkggI6t0gfSVAgECrgKC2ynmOAAECdwKCegfiKwECBFoFBHVNzjUCBAjsEBDUHVhuJUCAwJqAoK7puEaAAIEdAoK6GcuNBAgQWBcQ1HUfVwkQILBZQFA3U7mRAAEC6wKCuu7z6qrfCRAg8CAgqA8kfiBAgECbgKC2uXmKAAECDwKC+kCy/wdPECBAYBEQ1EXBhwABAh0EBLUDolcQIEBgERDURaHnx7sIECgrIKhlR+/gBAj0FvgGAAD//w6D+X8AAAAGSURBVAMA6oAIoYedyMQAAAAASUVORK5CYII="
+    },
+    {
+      "id": "coll-3",
+      "customerId": "cust-2",
+      "customerName": "Clinique de l'Amitié",
+      "neighborhood": "Médina",
+      "routeId": "route-today-2",
+      "scheduledDate": "2026-06-20",
+      "status": "Complété",
+      "collectedWeightKg": 142,
+      "collectedAt": "2026-06-20T09:12:00Z",
+      "driverName": "Abdou Karim Fall",
+      "photoBefore": "",
+      "photoAfter": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "signature": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "coll-4",
+      "customerId": "cust-3",
+      "customerName": "Boulangerie Jaama",
+      "neighborhood": "Rufisque",
+      "routeId": "route-today-2",
+      "scheduledDate": "2026-06-20",
+      "status": "En attente",
+      "collectedWeightKg": 0,
+      "collectedAt": null,
+      "driverName": "Abdou Karim Fall",
+      "photoBefore": "",
+      "photoAfter": "",
+      "signature": ""
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-today-1",
+      "name": "Tournée A - Almadies & Ngor",
+      "driverName": "Pathé Diagne",
+      "agents": [
+        "Cheikh Gueye",
+        "Lamine Diop"
+      ],
+      "vehicle": "Camion Benne Volvo 18T (DK-4291-AZ)",
+      "status": "En cours",
+      "gpsPoints": [
+        {
+          "lat": 14.7475,
+          "lng": -17.5147
+        },
+        {
+          "lat": 14.7512,
+          "lng": -17.5023
+        },
+        {
+          "lat": 14.7121,
+          "lng": -17.4691
+        }
+      ],
+      "createdAt": "2026-06-20T06:00:00Z"
+    },
+    {
+      "id": "route-today-2",
+      "name": "Tournée B - Plateau & Médina & Rufisque",
+      "driverName": "Abdou Karim Fall",
+      "agents": [
+        "Mamadou Sow",
+        "Ibrahima Diallo"
+      ],
+      "vehicle": "Compacteur MAN 12T (DK-8842-BA)",
+      "status": "En cours",
+      "gpsPoints": [
+        {
+          "lat": 14.6854,
+          "lng": -17.4475
+        },
+        {
+          "lat": 14.6651,
+          "lng": -17.4332
+        },
+        {
+          "lat": 14.7645,
+          "lng": -17.3712
+        }
+      ],
+      "createdAt": "2026-06-20T06:30:00Z"
+    },
+    {
+      "id": "route-1781960973898",
+      "name": "PIKINE NORD",
+      "driverName": "Lamine Seck",
+      "agents": [
+        "Cheikh Gueye",
+        "Lamine Diop",
+        "Ibrahima Diallo"
+      ],
+      "vehicle": "Triporteur Électrique Eco-Tri 1.5t",
+      "status": "Préparé",
+      "gpsPoints": [],
+      "createdAt": "2026-06-20T13:09:33.898Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Sac de tri Biodégradable 50L",
+      "price": 350,
+      "type": "sac",
+      "stock": 1500,
+      "description": "Lot de sacs résistants pour déchets de cuisine."
+    },
+    {
+      "id": "prod-2",
+      "name": "Sac Réutilisable Résistant 100L",
+      "price": 600,
+      "type": "sac",
+      "stock": 850,
+      "description": "Idéal pour plastiques, cartons et canettes."
+    },
+    {
+      "id": "prod-3",
+      "name": "Sac Renforcé Déchets Verts 250L",
+      "price": 1500,
+      "type": "sac",
+      "stock": 400,
+      "description": "Sacs de grande capacité pour résidus de jardinage."
+    },
+    {
+      "id": "prod-4",
+      "name": "Poubelle à Roulettes Standard 120L",
+      "price": 25000,
+      "type": "bac",
+      "stock": 120,
+      "description": "Plastique PEHD haute densité, vert ou jaune."
+    },
+    {
+      "id": "prod-5",
+      "name": "Poubelle à Roulettes Grand Format 240L",
+      "price": 42000,
+      "type": "bac",
+      "stock": 75,
+      "description": "Parfaite pour commerces et grandes familles."
+    },
+    {
+      "id": "prod-6",
+      "name": "Bac Roulant Renforcé Pro 660L",
+      "price": 165000,
+      "type": "bac",
+      "stock": 18,
+      "description": "Fourni avec prise de levage mécanique universelle."
+    }
+  ],
+  "rentals": [
+    {
+      "id": "rent-1",
+      "name": "Location Benne Chantiers BTP 10m³",
+      "pricePerWeek": 120000,
+      "type": "benne",
+      "description": "Pour gravats, bétons et déchets de démolition."
+    },
+    {
+      "id": "rent-2",
+      "name": "Location Benne Chantiers BTP 15m³",
+      "pricePerWeek": 175000,
+      "type": "benne",
+      "description": "Idéale chantiers de moyenne envergure."
+    },
+    {
+      "id": "rent-3",
+      "name": "Location Bac Industriel Fermé 5m³",
+      "pricePerWeek": 60000,
+      "type": "bac-indus",
+      "description": "Sécurisé, idéal pour cartons de supermarchés."
+    }
+  ],
+  "complaints": [
+    {
+      "id": "compl-1",
+      "customerId": "cust-1",
+      "customerName": "Famille Silla",
+      "title": "Retard de collecte de Mardi",
+      "description": "Le camion n'est pas passé mardi matin, nous avons dû laisser le bac à l'extérieur.",
+      "status": "Ouvert",
+      "priority": "Moyenne",
+      "createdAt": "2026-06-19T16:00:00Z",
+      "resolutionText": ""
+    },
+    {
+      "id": "compl-2",
+      "customerId": "cust-3",
+      "customerName": "Boulangerie Jaama",
+      "title": "Besoin de sacs de rechange",
+      "description": "Nous n'avons pas reçu notre dotation mensuelle de 50 sacs de tri 100L.",
+      "status": "Résolu",
+      "priority": "Haute",
+      "createdAt": "2026-06-18T10:30:00Z",
+      "resolutionText": "Sacs livrés le 19 Juin par l'équipage de la tournée de Rufisque."
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "customerName": "Famille Silla",
+      "amount": 9000,
+      "method": "Wave",
+      "code": "WAVE-98273-DK",
+      "status": "Réussi",
+      "date": "2026-06-10T14:22:00Z"
+    },
+    {
+      "id": "pay-2",
+      "customerName": "Amadou Kane",
+      "amount": 15000,
+      "method": "Orange Money",
+      "code": "OM-7726-AA",
+      "status": "Réussi",
+      "date": "2026-06-12T09:12:00Z"
+    },
+    {
+      "id": "pay-3",
+      "customerName": "Clinique de l'Amitié",
+      "amount": 180000,
+      "method": "Virement Bancaire",
+      "code": "BOA-DK-21021",
+      "status": "Réussi",
+      "date": "2026-06-05T11:45:00Z"
+    },
+    {
+      "id": "pay-4",
+      "customerName": "Boulangerie Jaama",
+      "amount": 75000,
+      "method": "Wave",
+      "code": "WAVE-44102-DK",
+      "status": "Réussi",
+      "date": "2026-06-02T16:30:00Z"
+    }
+  ]
+}

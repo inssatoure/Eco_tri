@@ -1,0 +1,11 @@
+{
+  "name": "Eco-Tri",
+  "description": "Système d'exploitation SaaS de gestion complète des déchets au Sénégal - CRM, Collectes, Tournées et Assistant IA",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
